@@ -1,6 +1,6 @@
 // Les seules lignes à modifier
 const CONFIG = {
-  utilisateur: "TON-PSEUDO-GITHUB",
-  depot: "assistant-vocal",
+  utilisateur: "Legsusgames",
+  depot: "jarvis-telechargements",
   email: "ton-adresse-de-contact@exemple.fr"
 };
