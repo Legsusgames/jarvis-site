@@ -1,6 +1,6 @@
-// Les seules lignes à modifier
+// Dépôt des versions publiques de Jarvis.
 const CONFIG = {
   utilisateur: "Legsusgames",
   depot: "jarvis-telechargements",
-  email: "ton-adresse-de-contact@exemple.fr"
+  email: ""
 };
