@@ -1,7 +1,14 @@
-# Jarvis site — import pending
+# Jarvis site
 
-Private repository created for the user's uploaded `jarvis-site (1).zip` archive.
+Imported from the uploaded `jarvis-site (1).zip` archive into this repository's `main` branch.
 
-The archive listing was verified: `index.html`, `config.js`, `orbe-ecoute.webp`, and `orbe-ok.webp`. The available GitHub connector only exposes text-file push operations, so it could not faithfully transfer the original site and its binary WEBP images. `index.html` is therefore an explicit status placeholder, not a copy of the uploaded site. The full import remains incomplete.
+## Imported files
 
-The archive did not contain a Windows `.exe`; no application release or download target was created. The configuration values in `config.js` remain the supplied example placeholders.
+- `index.html` — the site's French-language page and interactive browser demo.
+- `config.js` — copied with the example placeholder values from the archive; replace them with the intended GitHub username, release repository, and contact email before use.
+
+## Omitted archive assets
+
+The archive also contains `orbe-ecoute.webp` and `orbe-ok.webp`. They were not uploaded: the available GitHub file-write connector supports text files only. The imported `index.html` does not reference either filename; its demo orb is drawn inline as SVG. The WEBP files are therefore not included in this repository.
+
+The archive contains no Windows installer. No release or Pages configuration was created as part of this import.
